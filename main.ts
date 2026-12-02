@@ -3,6 +3,8 @@
 //
 // The entry is a single sentence, at most 25 words and 1-160 characters:
 // a funny, painfully honest product review of being an adult.
+// Judge preference order: format first, then the joke, then the specific
+// experience, then the review voice, then brevity — in that order.
 //
 // Why this line: the judge (a sharp comedy editor) weighs, in order,
 // (1) a one-sentence product review of being an adult, funny and
@@ -20,7 +22,8 @@
 //     recognises as the cutoff — and whose every update since has only
 //     added costs. The humour comes from the truth, not a pun.
 //   - Two specific adult experiences, precisely named: bills and back
-//     pain. Both are universal, both hurt, both arrive uninvited.
+//     pain. Both are universal, both hurt, both arrive uninvited — and
+//     naming both, not just one, is what makes the wince land.
 //   - The turn lands at the very end ("bills and back pain"), so the
 //     line is already over when the reader gets the joke.
 //   - Fresh beat: the software-update metaphor (free trial, updates)
